@@ -1,0 +1,41 @@
+# Scope graphify to slow-changing infra only: tools/, skills, templates,
+# top-level docs. Mirrors .gitignore's personal-data exclusions so the graph
+# never ingests application content and never needs a daily rebuild just
+# because /daily wrote new state or reports.
+#
+# Rationale: see brainstorm in session 2026-10-31 - the automated /daily cron
+# (ops/daily-run.sh) must stay unaffected; excluding its churn here keeps the
+# graph fresh for days instead of every run, and keeps personal data (CVs,
+# cover letters, motivational letters, job tracker, company research, gmail
+# sync state) out of anything graphify's semantic pass might touch.
+
+# Personal/output documents
+documents/
+cv/
+cover_letters/
+motivational_letters/
+reports/
+
+# Daily-churning state and personal search history
+job_scraper/
+company_research/
+gmail_sync/
+job_search_tracker.csv
+
+# Build artifacts already excluded from git
+*.pdf
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+build/
+
+# Dependencies
+node_modules/
+.agents/**/node_modules
+.agents/usage/
+
+# graphify's own output
+graphify-out/

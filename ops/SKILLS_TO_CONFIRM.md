@@ -1,0 +1,68 @@
+# Skills for Linh to Confirm
+
+These ATS keywords were supplied for Linh but are not yet supported by her update, CV, thesis or certificates. Check only skills Linh can explain with a real example. Until confirmed, a keyword may appear only in a tailored CV skills section when a posting asks for it, never in an experience bullet, story or letter claim.
+
+- [ ] Investment Research
+- [ ] Portfolio Management
+- [ ] Portfolio Analysis
+- [ ] Asset Allocation
+- [ ] Asset Valuation
+- [ ] Company Valuation
+- [ ] DCF Analysis
+- [ ] Comparable Company Analysis
+- [ ] Precedent Transactions
+- [ ] Financial Statement Analysis
+- [ ] Risk-Return Analysis
+- [ ] Performance Measurement
+- [ ] Corporate Finance
+- [ ] Capital Budgeting
+- [ ] Budgeting
+- [ ] Forecasting
+- [ ] Variance Analysis
+- [ ] Customer Due Diligence
+- [ ] Enhanced Due Diligence
+- [ ] AML
+- [ ] Sanctions Screening
+- [ ] Risk Assessment
+- [ ] Operational Risk
+- [ ] Compliance Monitoring
+- [ ] SLA Management
+- [ ] Business Intelligence
+- [ ] Dashboarding
+- [ ] Advanced Excel
+- [ ] SQL
+- [ ] Tableau
+- [ ] SAP
+- [ ] Strategic Analysis
+- [ ] Business Strategy
+- [ ] Corporate Strategy
+- [ ] Strategic Planning
+- [ ] Market Research
+- [ ] Market Entry Strategy
+- [ ] Competitive Analysis
+- [ ] Business Case Development
+- [ ] Implementation Roadmaps
+- [ ] Structured Problem Solving
+- [ ] Hypothesis-Driven Analysis
+- [ ] Issue Trees
+- [ ] MECE
+- [ ] SWOT
+- [ ] Porter's Five Forces
+- [ ] Business Analysis
+- [ ] Requirements Gathering
+- [ ] BRDs
+- [ ] User Stories
+- [ ] Process Mapping
+- [ ] Business Process Improvement
+- [ ] KPI Design
+- [ ] KPI Reporting
+- [ ] Performance Management
+- [ ] Operations Management
+- [ ] Lean
+- [ ] Stakeholder Management
+- [ ] Project Management
+- [ ] Agile
+- [ ] Scrum
+- [ ] Change Management
+- [ ] Cross-functional Collaboration
+- [ ] Presentation

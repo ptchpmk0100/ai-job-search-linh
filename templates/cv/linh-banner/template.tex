@@ -1,0 +1,74 @@
+%-------------------------------------------------------------------
+% linh-banner: Linh's own design (blue banner, round photo, centred section bars), A4, 1 page.
+% Rebuilt in LaTeX so the PDF text layer reads top to bottom (ATS).
+% Profile-agnostic skeleton. Replace every [PLACEHOLDER]. Compile with pdflatex from cv/.
+% Dates: single ASCII hyphen only.
+%-------------------------------------------------------------------
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[lining]{InriaSerif}
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{fontawesome5,enumitem,tikz,xcolor}
+\usepackage[protrusion=false,expansion=false]{microtype}
+\DisableLigatures[T,f]{encoding = *, family = *}
+\usepackage[a4paper,left=1.5cm,right=1.5cm,top=0.55cm,bottom=0.6cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\input{glyphtounicode}\pdfgentounicode=1
+\definecolor{linhblue}{RGB}{46,94,123}
+\definecolor{linhdot}{RGB}{146,171,185}
+\setlength{\parindent}{0pt}\pagestyle{empty}
+% never split a word: a hyphenated keyword is missed by an ATS
+\hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=2em
+\color{black!82}\newcounter{cvdot}
+
+% #1 title, #2 centred between two bars
+\newcommand{\cvsection}[1]{\par\vspace{4pt}%
+  \makebox[\textwidth][c]{\hspace*{-3cm}\color{linhblue}\rule[2pt]{7.6cm}{4.5pt}%
+  \makebox[3.8cm][c]{\large\bfseries #1}\rule[2pt]{7.6cm}{4.5pt}\hspace*{-3cm}}\par\vspace{4pt}}
+% #1 role at employer, #2 dates
+\newcommand{\cvjob}[2]{\par\vspace{2pt}%
+  \stepcounter{cvdot}\tikz[remember picture,baseline=-0.6ex]\node[circle,fill=linhdot,inner sep=2.6pt](cvdot\thecvdot){};%
+  \ifnum\value{cvdot}=2\begin{tikzpicture}[remember picture,overlay]\draw[linhdot,line width=0.7pt](cvdot1)--(cvdot2);\end{tikzpicture}\fi\hspace{5pt}\textbf{#1}\hfill\textit{#2}\par}
+% #1 degree and dates, #2 institutions
+\newcommand{\cvdegree}[2]{\par\vspace{2pt}\textbf{#1}\par\hspace*{8pt}\textbf{\textit{\small #2}}\par}
+\newenvironment{cvbullets}{\begin{itemize}[leftmargin=26pt,itemsep=0.8pt,topsep=2pt,parsep=0pt]\small}{\end{itemize}}
+
+% Header. #1 name, #2 city, #3 phone, #4 email, #5 LinkedIn handle, #6 work authorisation, #7 photo file
+\newcommand{\cvheader}[7]{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[linhblue](current page.north west) rectangle ([yshift=-5cm]current page.north east);
+    \begin{scope}
+      \clip ([xshift=3.15cm,yshift=-2.02cm]current page.north west) circle (1.72cm);
+      \node at ([xshift=3.15cm,yshift=-2.02cm]current page.north west) {\includegraphics[width=3.5cm]{#7}};
+    \end{scope}
+  \end{tikzpicture}%
+  \vbox to 4.2cm{\color{white}\vspace{0.55cm}%
+    \hspace*{3.9cm}{\fontsize{32}{36}\selectfont\bfseries #1}\par\vspace{7pt}
+    \hspace*{3.9cm}\makebox[6.6cm][l]{\faMapMarker*\hspace{6pt}#2}\faPhone*\hspace{6pt}#3\par\vspace{4pt}
+    \hspace*{3.9cm}\makebox[6.6cm][l]{\faEnvelope\hspace{6pt}\href{mailto:#4}{#4}}\faLinkedin\hspace{6pt}\href{https://www.linkedin.com/in/#5}{\textit{linkedin.com/in/#5}}\par
+    \vfill{\small\textbf{Work Authorization:} #6\par}}\par\vspace{0.42cm}}
+
+\begin{document}
+\cvheader{[NAME]}{[CITY, COUNTRY]}{[PHONE]}{[EMAIL]}{[LINKEDIN_HANDLE]}{[WORK_AUTHORISATION]}{../documents/cv/photo.jpg}
+
+{\small [SUMMARY: 3-4 sentences, role-targeted, no unsupported claim]\par}
+
+\cvsection{Experience}
+\cvjob{[ROLE] at [EMPLOYER]}{[MON YYYY - MON YYYY]}
+\begin{cvbullets}
+  \item [BULLET]
+\end{cvbullets}
+
+\cvsection{Education}
+\cvdegree{[DEGREE] \textbar{} [YYYY - YYYY]}{[INSTITUTIONS]}
+\begin{cvbullets}
+  \item \textbf{GPA:} [GPA]
+  \item \textbf{Honor:} [HONOUR]
+  \item \textbf{Master's Thesis:} [TITLE]
+\end{cvbullets}
+
+\cvsection{Skills}
+{\small
+\textbf{[GROUP]:} [SKILLS]\par
+}
+\end{document}

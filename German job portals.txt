@@ -1,0 +1,9 @@
+German public job-source checklist for Linh
+
+1. Search German portal indexes directly with the exact English/German area × level queries in `.claude/skills/job-scraper/search-queries.md`.
+2. Sources: StepStone, Indeed Germany, LinkedIn public jobs, Xing, Bundesagentur für Arbeit Jobsuche, Stellenanzeigen.de, Jobware, Kimeta, Absolventa, Stellenwerk, EnglishJobs.de, Arbeitnow and eFinancialCareers Germany.
+3. Use the public LinkedIn CLI and web-search `site:` queries. Never use email alerts, an account, cookies, a login, a signed-in browser or a form submission.
+4. Prefer employer career pages. The verified automatic list is `ops/watchlist.example.json`; blocked/JavaScript/manual sources and ready links are in `ops/MANUAL_SEARCH.md`.
+5. Include junior, entry-level, graduate and trainee programmes plus voluntary and unspecified internships. Exclude working-student-only and mandatory-internship-only roles, while listing each with its reason. Keep mixed voluntary/mandatory internships.
+6. Investment Management is first priority, but all banking, finance and stated adjacent areas remain visible. Weak fit, low score, missing experience and another finance area never hide a posting.
+7. Work rights, language, eligibility and enrolment are flags. Linh decides; the system never applies or changes a status.

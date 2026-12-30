@@ -1,0 +1,180 @@
+%-------------------------------------------------------------------
+% linh-business: single-column business CV (SWE_Resume layout), Lato, 1 page, A4.
+% Profile-agnostic skeleton. Replace every [PLACEHOLDER] token.
+% Compile engine: pdflatex (lato package, fontawesome5, T1 fontenc). Run from cv/.
+% Date arguments: single ASCII hyphen only ("2021 - 2022"), never "--".
+%-------------------------------------------------------------------
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{fontawesome5}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% T1 encoding keeps accents (ü, ä) and kerned words in one piece in the PDF text layer (ATS)
+\usepackage[T1]{fontenc}
+
+% Custom font
+\usepackage[default]{lato}
+
+% Keep words whole in the PDF text layer (ATS): without this some extractors read
+% "PyT orch" (T kerning) and keep fi/fl/ff as single ligature characters.
+% Check: tools/verify_pdf.py --clean-words
+\usepackage[protrusion=false,expansion=false]{microtype}
+\DisableLigatures[T,f]{encoding = *, family = *}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------%
+% Custom commands (inlined from custom-commands.tex)
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\definecolor{Black}{RGB}{0, 0, 0}
+\newcommand{\seticon}[1]{\textcolor{Black}{\csname #1\endcsname}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\LARGE \textbf{[YOUR_NAME]}} \\[6pt]
+
+    {\small
+    % Omit location entirely when it is not confirmed; never print a placeholder.
+    \seticon{faMapMarkerAlt}\ [CONFIRMED_CITY_AND_COUNTRY]
+    \quad
+    \seticon{faPhone}\ [YOUR_PHONE]
+    \quad
+    \href{mailto:[YOUR_EMAIL]}{
+        \seticon{faEnvelope}\ [YOUR_EMAIL]
+    }
+    } \\[4pt]
+
+    {\small
+    \href{https://[YOUR_LINKEDIN_URL]}{
+        \seticon{faLinkedin}\ [YOUR_LINKEDIN_URL]
+    }
+    % Add another professional link only when ownership and URL are confirmed.
+    }
+\end{center}
+\vspace{-8pt}
+
+%-----------SUMMARY-----------%
+{\small [SUMMARY: target role, strongest confirmed evidence, and value offered]}\\[4pt]
+
+%-----------EXPERIENCE-----------%
+\section{Professional Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{[ROLE]}{[MM/YYYY - MM/YYYY]}
+{[ORGANISATION]}{[CITY, COUNTRY]}
+\resumeItemListStart
+    \resumeItem{[BULLET: action, scope, and evidenced outcome]}
+    \resumeItem{[BULLET]}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------%
+\section{Education}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{[INSTITUTION]}{[Expected YEAR | MM/YYYY - MM/YYYY]}
+{[DEGREE] ([GRADE only when confirmed; omit an unknown scale])}{[CITY, COUNTRY only when confirmed]}
+\resumeItemListStart
+    \resumeItem{\textbf{Relevant Coursework:} [CONFIRMED COURSES that match the posting]}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------%
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+\small{\item{
+    \textbf{Business \& Finance}{: [CONFIRMED SKILLS]} \\
+    \textbf{Tools}{: [CONFIRMED TOOLS]} \\
+    % Omit Languages until a language and level are confirmed.
+}}
+\end{itemize}
+
+%-----------OPTIONAL EVIDENCE-----------%
+\section{Selected Projects \& Certifications}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{[CONFIRMED PROJECT OR CERTIFICATION]}}{\emph{[DATE]}}
+  \resumeItemListStart
+    \resumeItem{[BULLET: Linh's role, action, and evidenced outcome]}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\end{document}

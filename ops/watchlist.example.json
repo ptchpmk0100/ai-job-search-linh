@@ -1,0 +1,19 @@
+{
+  "_comment": "Verified public career pages that exposed real offer links on 2026-11-28. tools/watchlist.py fetches them through the robots-aware fetcher. Manual-only employers are in ops/MANUAL_SEARCH.md.",
+  "pages": [
+    {"name": "Bright Capital - private credit (Frankfurt)", "url": "https://brightcapital.jobs.personio.de/", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "Afinum - private equity (Frankfurt/Munich)", "url": "https://afinum-management-gmbh.jobs.personio.de/?language=de", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "Lennertz - family office, PE and VC", "url": "https://lennertz.jobs.personio.de/?language=en", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "DW Real Estate - asset management (Frankfurt)", "url": "https://www.dw-realestate.com/jobs", "offer_url_contains": ["/jobs/"], "max_first": 15},
+    {"name": "LAIQON - asset and wealth management", "url": "https://laiqon-1.jobs.personio.com/?language=en", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "Crossgate - corporate finance and M&A (Frankfurt)", "url": "https://ccf.jobs.personio.de/", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "FalkenSteg - corporate finance and forensic", "url": "https://falkensteg-gmbh.jobs.personio.de/?language=de", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "QPLIX - investment finance and wealth tech", "url": "https://qplix.jobs.personio.de/", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "Merantix - venture capital", "url": "https://merantix.jobs.personio.de/?language=en", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "360T - treasury, FX and payments (Frankfurt)", "url": "https://360t.jobs.personio.de/", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "Cashlink - fintech, compliance and risk (Frankfurt)", "url": "https://cashlink.jobs.personio.de/?language=en", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "Finlex - insurance fintech and transaction risk", "url": "https://finlex.jobs.personio.de/", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "PKF Wulf - audit, tax and controlling (Stuttgart)", "url": "https://pkf-wulf-gruppe.jobs.personio.de/", "offer_url_contains": ["/job/"], "max_first": 15},
+    {"name": "Munich Re and MEAG - investment and insurance", "url": "https://careers.munichre.com/en/category/asset-and-investment-management-jobs/3167/32283520/1", "offer_url_contains": ["/en/job/"], "max_first": 15}
+  ]
+}

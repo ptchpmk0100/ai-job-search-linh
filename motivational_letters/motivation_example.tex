@@ -1,0 +1,65 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Motivational Letter - [Company], [Role]
+%
+% Example motivational letter with placeholder content, following the
+% 5-step master structure and skeleton in RULES.md section 9. This is the
+% structural reference for /apply (see RULES.md) and the CI smoke test for
+% motivation.cls: it must always compile with xelatex to exactly 1 page.
+% Fonts come from ../cover_letters/OpenFonts/, so this file only compiles
+% correctly from inside motivational_letters/.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{motivation}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\rfoot{Page \thepage \hspace{0pt}}
+\thispagestyle{empty}
+\renewcommand{\headrulewidth}{0pt}
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     BANNER: full name + the whole role title, as the posting words it
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\motivationbanner{[YOUR NAME]}{[Position Title]}
+\bannerspace
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     RECIPIENT BLOCK - only lines the posting actually stated
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\currentdate{\today}
+\companyname{[Company Name]}
+\companyaddress{[Contact Person, only if named] \\{} [Postcode / City, only if stated]}
+
+\lettercontent{Dear [Name / Hiring Team],}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     STEP 2: brief introduction - interest, 3-5 job-related courses from
+%     the course bank (RULES.md 5.2), the theory-to-practice bridge
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\lettercontent{I am writing to express my strong interest in applying for the [position] at [Company] for [program/department]. As a highly motivated and ambitious [field] student, I am eager to contribute my skills and knowledge to [Company] while gaining valuable practical experience in [area]. Currently pursuing my [degree] at [University], I have developed a solid foundation in [course 1], [course 2], [course 3] and [course 4], which relate directly to [the role's task]. However, I believe that true learning comes from combining theoretical knowledge with real-world application, and this [position] would provide me with the perfect opportunity to bridge this gap.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     STEP 3: one project, Problem -> Tool/Method -> Result, from the
+%     project bank (RULES.md 5.3), tied to a company-specific fact
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\lettercontent{What particularly attracted me to [Company] is [specific, dated project/technology]. My last project, [project name], relates directly to it: [Problem]. I used [Tool/Method] to [Action], and the result was [Result, with a number or run log]. [Optional: my mind is still coming up with new ideas for ...]}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     STEP 4: soft-skill / learning side, with one concrete anchor
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\lettercontent{Furthermore, I am eager to learn from professionals in the field and gain firsthand experience in the practical application of my academic knowledge. My experience with [project/research] allowed me to develop [skill] and [skill], and I am confident that these skills, coupled with my interest in [field], would enable me to make a meaningful contribution to [team/task]. I see this [position] as the next step toward growing both technically and professionally.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     STEP 5: ending - reassure interest, invite contact
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\lettercontent{If this is something that [Company] may be interested in, please do not hesitate to contact me; I am available from [date] for [duration]. My CV with more details is attached. I am genuinely excited about the possibility of contributing to [Company] and would be glad to be considered for the [position]. Thank you for your time and consideration.}
+
+\begin{flushright}
+\closing{Kind regards,}
+
+\signature{[YOUR NAME]}
+\end{flushright}
+\end{document}
